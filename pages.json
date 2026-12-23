@@ -1,0 +1,9 @@
+{
+  "site": {"title":"Marcelo Lois - Investment Form","brand":"Marcelo Lois","theme":"red","language":"en","translator":true},
+  "form": {
+    "plans": [{"id":"starter","label":"Starter $100 - $999","min":100,"max":999,"rate":0.10},{"id":"growth","label":"Growth $1,000 - $4,999","min":1000,"max":4999,"rate":0.15},{"id":"premium","label":"Premium $5,000 - $19,999","min":5000,"max":19999,"rate":0.20},{"id":"vip","label":"VIP $20,000+","min":20000,"max":1000000,"rate":0.25}],
+    "currencies": ["USD","NGN","GBP","USDT"],
+    "durations": ["3 months","6 months","12 months","24 months"],
+    "languages": ["en","fr","es","pt","de","it","ar","zh-CN","hi","sw","yo","ig","ha","ru","tr","uk","pl","nl"]
+  }
+}
